@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waqas Ahmad Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">My Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#education">EDUCATION</a></li>
+            <li><a href="#skills">SKILLS</a></li>
+            <li><a href="#projects">PROJECTS</a></li>
+            <li><a href="#Feedback">FEEDBACK</a></li>
+        </ul>
+        <button id="themeBtn">Dark Mode</button>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="home-section">
+        <div class="home-container">
+            <img src="profile.jpg" alt="Profile Photo" class="home-profile-photo">
+            <div class="home-text">
+                <p>Hello! I'm</p>
+                <h1>Waqas Ahmad</h1>
+                <p class="typing"><span id="typing-text"></span></p>
+            </div>
+        </div>
+    </section>
+
+   <!-- ABOUT SECTION -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hello! My name is <strong>Waqas Ahmad</strong>, and I am currently pursuing a <strong>BS in Software Engineering</strong> from the <b>university of Engineering and Technology Peshawar</b>. This is my first semester and I am highly motivated to build a strong foundation in programming and web development. Over time, I have gained basic skills in <em>HTML, CSS, and C programming</em>, and I am continuously learning new technologies to expand my knowledge and capabilities. My goal is to become a proficient software engineer who can develop efficient and user-friendly applications. In addition to my technical interests, I enjoy problem-solving, exploring new tools, and working on small projects that challenge me to think critically and creatively. I am committed to lifelong learning and aspire to contribute to innovative software solutions in the future.
+    </p>
+    
+</section>
+
+
+    <!-- EDUCATION SECTION -->
+<section id="education">
+    <h2>Academic Background</h2>
+
+    <div class="edu-controls">
+
+
+        <select onchange="filterTable(this.value)">
+            <option value="all">All Levels</option>
+            <option value="Primary">Primary</option>
+            <option value="Matric">Matric</option>
+            <option value="Intermediate">Intermediate</option>
+            <option value="BS">BS</option>
+        </select>
+        <select onchange="sortTable(this.value)">
+            <option value="">Sort by Year</option>
+            <option value="asc">Ascending</option>
+            <option value="desc">Descending</option>
+        </select>
+
+    </div>
+
+    <table id="eduTable">
+        <thead>
+            <tr>
+                <th>Level</th>
+                <th>Major</th>
+                <th>Institute</th>
+                <th>Year</th>
+                <th>Result</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>Primary</td><td>Science</td><td>HSS</td><td>2008-2018</td><td>Average</td></tr>
+            <tr><td>Matric</td><td>Science</td><td>IMSC</td><td>2018-2020</td><td>Good</td></tr>
+            <tr><td>Intermediate</td><td>Pre-Medical</td><td>PPSC</td><td>2020-2023</td><td>Best</td></tr>
+            <tr><td>BS</td><td>Software Engineering</td><td>UET Abbottabad</td><td>2025-2029</td><td>In Progress</td></tr>
+        </tbody>
+    </table>
+</section>
+
+
+    <!-- SKILLS SECTION -->
+    <section id="skills">
+        <h2>SKILLS</h2>
+        <div class="skill"><span>HTML</span><div class="bar"><div class="fill html">70%</div></div></div>
+        <div class="skill"><span>CSS</span><div class="bar"><div class="fill css">75%</div></div></div>
+        <div class="skill"><span>C</span><div class="bar"><div class="fill c">85%</div></div></div>
+        <div class="skill"><span>Java</span><div class="bar"><div class="fill java">50%</div></div></div>
+    </section>
+
+   <!-- PROJECTS SECTION -->
+<section id="projects">
+    <h2>PROJECTS</h2>
+    <div class="projects-container">
+        <div class="project-card">
+            <img src="heartRate.png" alt="Patient Heart Rate Monitoring System">
+            <p>Patient Heart Rate Monitoring System</p>
+        </div>
+        <div class="project-card">
+            <img src="foodOrder.png" alt="Food Ordering Program in C">
+            <p>Food Ordering Program in C</p>
+        </div>
+        <div class="project-card">
+            <img src="basicCalculator.png" alt="Basic Calculator in C">
+            <p>Basic Calculator in C</p>
+        </div>
+        <div class="project-card">
+            <img src="smartHome.png" alt="Smart Device Control Menu">
+            <p>Smart Device Control Menu</p>
+        </div>
+        <div class="project-card">
+            <img src="studentGrade.png" alt="Student Grade Calculator">
+            <p>Student Grade Calculator</p>
+        </div>
+        <div class="project-card">
+            <img src="billCaluculator.png" alt="PESCO Electricity Bill Calculator">
+            <p>PESCO Electricity Bill Calculator</p>
+        </div>
+    </div>
+</section>
+
+   <!-- VIEW CV -->
+<section id="cv" class="cv-section">
+    <h2 class="cv-title">My CV</h2>
+
+    <button class="cv-btn" onclick="toggleCV()">View</button>
+
+    <div id="cvContainer" class="cv-container">
+        <iframe src="cv.pdf"></iframe>
+    </div>
+</section>
+
+
+    <section id="Feedback" class="feedback-section">
+    <h2>Share Your Feedback</h2>
+
+    <form id="contactForm" class="contact-form">
+        <input
+            type="text"
+            name="name"
+            placeholder="Your Name"
+            required
+            pattern="[A-Za-z\s]{3,}"
+            title="Name must be at least 3 letters and contain only alphabets">
+        <input type="email" name="email" placeholder="Your Email" required>
+        
+ 
+
+        <label class="rating-label">Rate Us</label>
+        <div class="star-rating">
+            <input type="radio" id="star5" name="rating" value="5" required>
+            <label for="star5">★</label>
+            <input type="radio" id="star4" name="rating" value="4">
+            <label for="star4">★</label>
+            <input type="radio" id="star3" name="rating" value="3">
+            <label for="star3">★</label>
+            <input type="radio" id="star2" name="rating" value="2">
+            <label for="star2">★</label>
+            <input type="radio" id="star1" name="rating" value="1">
+            <label for="star1">★</label>
+        </div>
+
+        <textarea name="message" rows="5" placeholder="Your Feedback" required></textarea>
+        <button type="submit">submit</button>
+
+        <p id="successMsg" style="display:none; color: green; margin-top: 10px;">
+            Message submitted successfully ✔
+        </p>
+    </form>
+</section>
+
+   <footer>
+    <div class="follow">
+        <p>Follow us on</p>
+        <ul class="social-icons">
+            <li><a href="https://www.youtube.com/" target="_blank"><i class="fab fa-youtube"></i></a></li>
+            <li><a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a></li>
+            <li><a href="https://www.linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a></li>
+            <li><a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a></li>
+            <li><a href="https://www.x.com/" target="_blank"><i class="fab fa-twitter"></i></a></li>
+        </ul>
+    </div>
+    <p>© 2025 Waqas Ahmad | BS Software Engineering | UET ATD</p>
+</footer>
+
+
+</body>
+</html>
